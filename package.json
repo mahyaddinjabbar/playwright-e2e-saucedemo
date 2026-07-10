@@ -1,0 +1,26 @@
+{
+  "name": "playwright-e2e-saucedemo",
+  "version": "1.0.0",
+  "description": "E2E test automation framework for SauceDemo built with Playwright + TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "test-automation",
+    "page-object-model"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
