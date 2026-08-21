@@ -1,9 +1,9 @@
 import { type Page, type Locator, expect } from '@playwright/test';
 
-/**
- * Page Object for the SauceDemo login page.
- * Locators live here — never in test files.
- */
+
+// Page Object for the SauceDemo login page.
+// Locators live here — never in test files.
+
 export class LoginPage {
   readonly page: Page;
   readonly usernameInput: Locator;

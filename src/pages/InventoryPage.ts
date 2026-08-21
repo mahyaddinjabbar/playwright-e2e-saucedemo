@@ -1,8 +1,8 @@
 import { type Page, type Locator, expect } from '@playwright/test';
 
-/**
- * Page Object for the product inventory page (shown after successful login).
- */
+
+// Page Object for the product inventory page .
+
 export class InventoryPage {
   readonly page: Page;
   readonly title: Locator;
@@ -25,7 +25,6 @@ export class InventoryPage {
     await expect(this.inventoryItems.first()).toBeVisible();
   }
 
-  /** Adds a product to the cart by its visible name, e.g. "Sauce Labs Backpack". */
   async addProductToCart(productName: string): Promise<void> {
     const item = this.inventoryItems.filter({ hasText: productName });
     await item.getByRole('button', { name: 'Add to cart' }).click();

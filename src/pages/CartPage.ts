@@ -1,8 +1,6 @@
 import { type Page, type Locator, expect } from '@playwright/test';
 
-/**
- * Page Object for the shopping cart page.
- */
+// Page Object for the shopping cart page.
 export class CartPage {
   readonly page: Page;
   readonly cartItems: Locator;

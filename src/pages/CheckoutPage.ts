@@ -1,8 +1,8 @@
 import { type Page, type Locator, expect } from '@playwright/test';
 
-/**
- * Page Object covering the two-step checkout flow and the order confirmation.
- */
+
+// Page Object covering the two-step checkout flow and the order confirmation.
+
 export class CheckoutPage {
   readonly page: Page;
   readonly firstNameInput: Locator;

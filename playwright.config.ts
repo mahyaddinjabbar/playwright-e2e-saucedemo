@@ -23,13 +23,29 @@ export default defineConfig({
     video: 'retain-on-failure',
   },
   projects: [
+    // UI tests — run against SauceDemo in both browsers.
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
+      testIgnore: ['**/api/**', '**/accessibility/**'],
     },
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
+      testIgnore: ['**/api/**', '**/accessibility/**'],
+    },
+    // API tests — no browser involved; baseURL points at restful-booker
+    // so the API client stays free of hardcoded URLs.
+    {
+      name: 'api',
+      testMatch: '**/api/**/*.spec.ts',
+      use: { baseURL: 'https://restful-booker.herokuapp.com' },
+    },
+    // Accessibility scans — Chromium only (axe results don't vary by engine).
+    {
+      name: 'accessibility',
+      testMatch: '**/accessibility/**/*.spec.ts',
+      use: { ...devices['Desktop Chrome'] },
     },
   ],
 });

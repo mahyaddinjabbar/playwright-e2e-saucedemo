@@ -6,6 +6,8 @@
     "test": "playwright test",
     "test:chromium": "playwright test --project=chromium",
     "test:firefox": "playwright test --project=firefox",
+    "test:api": "playwright test --project=api",
+    "test:a11y": "playwright test --project=accessibility",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
     "report": "playwright show-report"
@@ -19,6 +21,7 @@
   ],
   "license": "MIT",
   "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
     "@playwright/test": "^1.53.0",
     "@types/node": "^22.0.0",
     "typescript": "^5.5.0"
